@@ -1,0 +1,15 @@
+==== SECURITY REPORT =====
+Successful logins: 2
+Failed logins: 5
+
+Failed login users:
+user1
+guest
+hacker
+user1
+user1
+
+ ==== SECURITY ALERTS ====
+
+Alert generated: 2026-11-14 17:08:31.586799
+WARNING: Multiple failed logins: user1

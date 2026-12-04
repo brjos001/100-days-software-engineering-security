@@ -1,0 +1,6 @@
+username,event,ip_address
+admin,failed_login,192.168.1.10
+john,successful_login,192.168.1.15
+admin,failed_login,192.168.1.10
+mary,successful_login,192.168.1.20
+admin,failed_login,192.168.1.10
